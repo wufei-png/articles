@@ -7,6 +7,20 @@
     "order": 1,
     "part": 1
   },
+  "codex-cache": {
+    "source": "codex-cache/article.md",
+    "english": "Does a Codex side chat break the main chat’s cache?",
+    "summary": "Two requests had exactly 20,128 input tokens. One hit the cache, the other missed. I also tried switching reasoning effort mid-conversation.",
+    "date": "2026-12-31",
+    "order": 10
+  },
+  "codex-fork": {
+    "source": "codex-fork/article.md",
+    "english": "When does forking a Codex thread pay off?",
+    "summary": "I worked out how much history a fork can keep before it costs more than staying in the original thread, then checked 481 follow-ups.",
+    "date": "2026-12-31",
+    "order": 9
+  },
   "feishu-shadow-agent": {
     "source": "feishu-shadow-agent/article.md",
     "english": "A quiet assistant for Feishu",
