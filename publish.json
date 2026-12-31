@@ -14,6 +14,13 @@
     "date": "2026-12-31",
     "order": 10
   },
+  "codex-compact": {
+    "source": "codex-compact/article.md",
+    "english": "What does Codex spend after compaction?",
+    "summary": "Across 18 compactions, the first automatic request had a median cache hit rate of 27.7%. That changes when I fork.",
+    "date": "2027-01-01",
+    "order": 11
+  },
   "codex-fork": {
     "source": "codex-fork/article.md",
     "english": "When does forking a Codex thread pay off?",
