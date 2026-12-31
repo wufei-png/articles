@@ -56,3 +56,9 @@
 实际挑消息时，我会在日志里找到那轮回复的最后一笔请求，把输入和输出 Token 加起来。再对最新一轮做同样的加法。前一个数除以后一个数，就能粗估分支要带走多少。看滚动条很难猜，一次测试就能带回好几屏日志。
 
 当然，要是只想问“那两个请求怎么撞上的”，我连日志都懒得翻。原会话里接着问就行，答案多半就在上面几条消息里。
+
+---
+
+继续阅读　[Codex 刚压完上下文，怎么又花了一笔？](https://wufei-png.github.io/wufei-png/writing/codex-compact/)
+
+[我的开源项目](https://github.com/wufei-png) · [订阅 RSS](https://wufei-png.github.io/wufei-png/rss.xml)

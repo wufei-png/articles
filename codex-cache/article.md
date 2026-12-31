@@ -50,3 +50,9 @@
 什么时候我才会开侧边？比如发版前最后一轮回归测试还在跑，同事来问：“刚才那个故障影响今天发版吗？”我得马上对照之前的记录回他，又不想打断测试。那就多读一次吧。
 
 *两组实验都用 GPT-6 Luna。切换强度用 Codex CLI 0.180.0，侧边聊天用桌面后端 0.180.0-alpha.5.1。*
+
+---
+
+继续阅读　[Codex 聊到一半，从哪里 Fork 才省额度？](https://wufei-png.github.io/wufei-png/writing/codex-fork/)
+
+[我的开源项目](https://github.com/wufei-png) · [订阅 RSS](https://wufei-png.github.io/wufei-png/rss.xml)

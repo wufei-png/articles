@@ -61,3 +61,9 @@
 每次压缩单独计算，再取中位数。用首笔输入近似保留下来的历史，会把少量新指令也算进去。续跑输出属于双方都要做的工作，已抵消。表里是日志折算和模型推算，没拿账户账单做差。
 
 按压缩响应 ID 匹配用量，排除分支、重复记录和不同模型标识。仅统计 gpt-6.2-sol。Mac 14 次、Ubuntu 4 次，其中分别有 13 次和 3 次能追踪到下一轮同模型用户提问。另一个带 codex/ 前缀的通道在 Ubuntu 上压缩时命中率很低，不能套用这张表。
+
+---
+
+继续阅读　[在 Codex 侧边栏问一句，主会话的缓存还在吗？](https://wufei-png.github.io/wufei-png/writing/codex-cache/)
+
+[我的开源项目](https://github.com/wufei-png) · [订阅 RSS](https://wufei-png.github.io/wufei-png/rss.xml)
